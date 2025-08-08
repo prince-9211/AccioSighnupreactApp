@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AccioSighnupreactApp/static/css/main.cd35c89a.css",
+    "main.js": "/AccioSighnupreactApp/static/js/main.1c66c2a3.js",
+    "static/js/453.13d68344.chunk.js": "/AccioSighnupreactApp/static/js/453.13d68344.chunk.js",
+    "index.html": "/AccioSighnupreactApp/index.html",
+    "main.cd35c89a.css.map": "/AccioSighnupreactApp/static/css/main.cd35c89a.css.map",
+    "main.1c66c2a3.js.map": "/AccioSighnupreactApp/static/js/main.1c66c2a3.js.map",
+    "453.13d68344.chunk.js.map": "/AccioSighnupreactApp/static/js/453.13d68344.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cd35c89a.css",
+    "static/js/main.1c66c2a3.js"
+  ]
+}
